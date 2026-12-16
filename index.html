@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RNE Driving School | Driving Lessons and Licences in Thabazimbi</title>
+<meta name="description" content="RNE Driving School in Thabazimbi offers learner's and driver's licence training for codes 08, 10 and 14, with unlimited lessons. Call 071 633 6489.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14171c;--blue:#1ea0dc;--red:#e0242b;--yel:#f5a623;--grey:#eef0f3;--text:#23272e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6;font-size:17px;padding-bottom:62px}
+h1,h2,h3{font-family:'Barlow Condensed',Impact,sans-serif;text-transform:uppercase;line-height:1.05;letter-spacing:.01em}
+h2{font-size:2.5rem;margin-bottom:8px;color:var(--ink)}
+h3{font-size:1.5rem;margin-bottom:4px}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+section{padding:60px 0}
+.road{height:10px;background:repeating-linear-gradient(90deg,var(--yel) 0 36px,transparent 36px 64px),var(--ink)}
+header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:3px solid var(--blue)}
+header .wrap{display:flex;align-items:center;gap:14px;padding-top:6px;padding-bottom:6px}
+header img{height:54px;width:auto;display:block}
+.brand{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.3rem;text-transform:uppercase;line-height:1;color:var(--ink)}
+.brand small{display:block;font-family:Barlow,sans-serif;font-weight:400;text-transform:none;font-size:.75rem;color:#555}
+nav{display:none;margin-left:auto;gap:22px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{color:var(--blue)}
+.btn{display:inline-block;padding:13px 26px;background:var(--red);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.15rem;text-transform:uppercase;text-decoration:none;border-radius:4px;border:2px solid var(--red)}
+.btn.blue{background:var(--blue);border-color:var(--blue)}
+.btn.ghost{background:transparent;border-color:#fff;color:#fff}
+.hero{background:var(--ink);color:#fff;padding:44px 0 54px}
+.hero .wrap{display:grid;gap:30px;align-items:center}
+.hero h1{font-size:3.4rem;color:#fff;margin-bottom:14px}
+.hero h1 span{color:var(--yel)}
+.hero p{max-width:46ch;color:#d5d9e0;margin-bottom:22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:#232830;border-left:4px solid var(--blue);padding:4px 12px;font-weight:600;font-size:.9rem}
+.photo{position:relative;border:5px solid #fff;border-radius:6px;overflow:hidden;box-shadow:10px 10px 0 var(--blue)}
+.photo img{display:block;width:100%;height:auto}
+.lplate{position:absolute;top:10px;left:10px;width:44px;height:44px;background:#fff;color:var(--red);font:700 1.9rem/44px 'Barlow Condensed',sans-serif;text-align:center;border:3px solid var(--red)}
+.packs{display:grid;gap:18px;margin-top:22px}
+.pack{border:2px solid var(--ink);border-radius:6px;padding:22px;position:relative;background:#fff}
+.pack.hot{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pack.hot h3{color:var(--yel)}
+.pack .now{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:3.2rem;color:var(--red);line-height:1}
+.pack.hot .now{color:#fff}
+.pack s{color:#777;font-size:.95rem}
+.pack.hot s{color:#aab}
+.tagb{position:absolute;top:-12px;right:14px;background:var(--yel);color:#111;font:700 .9rem 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:2px 10px}
+.extras{display:grid;gap:16px;margin-top:18px}
+.extra{background:var(--grey);border-left:6px solid var(--blue);padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.extra b{font-family:'Barlow Condensed',sans-serif;font-size:2rem;color:var(--ink)}
+ul.tick{list-style:none;margin:16px 0}
+ul.tick li{padding-left:28px;position:relative;margin-bottom:6px}
+ul.tick li:before{content:"";position:absolute;left:0;top:.4em;width:16px;height:16px;background:var(--blue);clip-path:polygon(14% 52%,0 66%,38% 100%,100% 22%,86% 8%,38% 70%)}
+.small{font-size:.9rem;color:#555;margin-top:14px}
+.band{background:var(--grey)}
+.split{display:grid;gap:28px;align-items:center}
+.gal{display:grid;gap:16px}
+.gal figure{background:#fff;border:1px solid #d6dae0;border-radius:6px;overflow:hidden}
+.gal img{display:block;width:100%;height:auto}
+.gal figcaption{padding:8px 14px;font-size:.9rem;color:#555}
+.map{border:0;width:100%;height:340px;border-radius:6px}
+.facts{list-style:none}
+.facts li{padding:11px 0;border-bottom:1px solid #d6dae0}
+.facts b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--blue)}
+footer{background:var(--ink);color:#b9bfca;text-align:center;padding:30px 20px;font-size:.9rem}
+footer a{color:var(--yel)}
+.bar{position:fixed;bottom:0;left:0;right:0;display:flex;z-index:30}
+.bar a{flex:1;text-align:center;padding:15px 8px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.2rem;text-transform:uppercase;text-decoration:none;color:#fff}
+.bar .c{background:var(--red)}
+.bar .w{background:#1f9d55}
+a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+@media(min-width:760px){
+body{padding-bottom:0}
+nav{display:flex}
+.bar{display:none}
+.hero .wrap{grid-template-columns:1.1fr 1fr}
+.hero h1{font-size:5rem}
+.packs{grid-template-columns:repeat(3,1fr)}
+.extras{grid-template-columns:1fr 1fr}
+.split{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:1fr 1fr 1fr;align-items:start}
+header .wrap{padding-top:8px;padding-bottom:8px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<img src="P1.png" alt="RNE Driving School logo">
+<div class="brand">RNE Driving School<small>Turning learners into legends</small></div>
+<nav>
+<a href="#packages">Prices</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Find us</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<div>
+<h1>Turning learners into <span>legends</span></h1>
+<p>Professional driver training in Thabazimbi for codes 08, 10 and 14. Book your lessons with RNE Driving School and start driving with confidence.</p>
+<div class="btns">
+<a class="btn" href="tel:+27716336489">Call 071 633 6489</a>
+<a class="btn ghost" href="https://wa.me/27716336489">WhatsApp us</a>
+</div>
+<div class="chips"><span>K53 training</span><span>Unlimited lessons</span><span>Codes 08, 10 &amp; 14</span></div>
+</div>
+<div class="photo"><span class="lplate">L</span><img src="P2.png" alt="RNE Driving School learner truck with phone numbers on the back"></div>
+</div>
+</div>
+<div class="road"></div>
+
+<section id="packages">
+<div class="wrap">
+<h2>Licence packages</h2>
+<p>Our students special prices for Code 10 (C1). Proof of student ID is required.</p>
+<div class="packs">
+<div class="pack"><h3>Learner's licence</h3><p><s>Was R950</s></p><div class="now">R800</div><p>Get your learner's licence test-ready.</p></div>
+<div class="pack hot"><span class="tagb">Best value</span><h3>Learner's + driver's</h3><p><s>Was R4,450</s></p><div class="now">R4,050</div><p>Both licences in one combined package.</p></div>
+<div class="pack"><h3>Driver's licence</h3><p><s>Was R3,500</s></p><div class="now">R3,250</div><p>Lessons and training for your driver's licence.</p></div>
+</div>
+<div class="extras">
+<div class="extra"><div><h3>Single lesson</h3><p>One hour with a professional instructor</p></div><b>R300</b></div>
+<div class="extra"><div><h3>Truck hire</h3><p>Reliable, affordable and professional</p></div><b>R700</b></div>
+</div>
+<ul class="tick">
+<li>Unlimited lessons on the packages</li>
+<li>50% deposit to get started</li>
+<li>Prices exclude booking fees</li>
+</ul>
+<p class="small">Prices are the students special advertised by RNE Driving School. Call to confirm current prices.</p>
+</div>
+</section>
+
+<section id="about" class="band">
+<div class="wrap split">
+<div>
+<h2>Learn with a school that knows the road</h2>
+<p>RNE Driving School is based in the Andante Centre in Thabazimbi. We teach learners of all levels, from first-time learner's licence applicants to students preparing for their driver's test.</p>
+<ul class="tick">
+<li>Professional driver training</li>
+<li>Codes 08, 10 and 14</li>
+<li>A learner truck marked clearly for safe practice</li>
+<li>Friendly, patient instruction</li>
+</ul>
+<div class="btns"><a class="btn blue" href="https://wa.me/27716336489?text=Hi%2C%20I%27d%20like%20to%20book%20driving%20lessons.">Book on WhatsApp</a></div>
+</div>
+<div class="photo"><img src="P3.png" alt="RNE Driving School sign above the Andante Centre entrance in Thabazimbi"></div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+<h2>See us around Thabazimbi</h2>
+<div class="gal" style="margin-top:18px">
+<figure><img src="P4.png" alt="Students special poster with licence package prices" loading="lazy"><figcaption>Our students special</figcaption></figure>
+<figure><img src="P5.png" alt="RNE Driving School contact banner" loading="lazy"><figcaption>Office No. 7, Andante Centre</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="contact" class="band">
+<div class="wrap">
+<h2>Find us</h2>
+<p style="margin-bottom:22px">Office No. 7, Andante Centre, next to Old Jet, Thabazimbi, 0380.</p>
+<div class="split" style="align-items:start">
+<iframe class="map" title="Map showing RNE Driving School in Thabazimbi" loading="lazy" src="https://www.google.com/maps?q=Andante+Centre,+Thabazimbi,+0380&output=embed"></iframe>
+<div>
+<ul class="facts">
+<li><b>Phone</b><a href="tel:+27716336489">071 633 6489</a> / <a href="tel:+27738958424">073 895 8424</a></li>
+<li><b>Email</b><a href="mailto:rnedrivingschool@gmail.com">rnedrivingschool@gmail.com</a></li>
+<li><b>Office</b>No. 7, Andante Centre, next to Old Jet, Thabazimbi</li>
+</ul>
+<p class="btns" style="margin-top:18px">
+<a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Andante+Centre,+Thabazimbi,+0380">Get directions</a>
+<a class="btn blue" href="https://www.google.com/maps/search/?api=1&query=Andante+Centre,+Thabazimbi,+0380">Open in Google Maps</a>
+</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<div class="road"></div>
+<footer>
+<p>&copy; RNE Driving School, Thabazimbi</p>
+<p style="margin-top:6px">Demo website by <a href="https://novawebatelier26.co.za">NovaWeb Atelier26</a></p>
+</footer>
+
+<div class="bar">
+<a class="c" href="tel:+27716336489">Call</a>
+<a class="w" href="https://wa.me/27716336489">WhatsApp</a>
+</div>
+
+</body>
+</html>
